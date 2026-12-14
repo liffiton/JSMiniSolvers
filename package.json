@@ -1,6 +1,6 @@
 {
   "name": "minisolvers",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Javascript API for the MiniSat and MiniCard constraint solvers.",
   "main": "dist/minisolvers.js",
   "scripts": {
@@ -19,7 +19,7 @@
     "@rollup/plugin-babel": "^7",
     "@rollup/plugin-commonjs": "^29",
     "@rollup/plugin-terser": "^1",
-    "ava": "^7",
+    "ava": "^8",
     "rollup": "^4"
   }
 }
